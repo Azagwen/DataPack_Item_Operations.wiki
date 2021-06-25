@@ -14,9 +14,9 @@ For the time being, there is only one type of Item Operation, and that type is `
 
 `dp_item_ops:block_top_block` will look for the following arguments :
 
-- [`data_type`](https://github.com/Azagwen/DataPack_Item_Operations/wiki/_new#data_type) (obligatory)
-- `item_used` OR `tag_used` (obligatory, both can't be used at the same time)
-- `targets` (obligatory)
+- [`data_type`](https://github.com/Azagwen/DataPack_Item_Operations/wiki#data_type) (obligatory)
+- [`item_used` OR `tag_used`](https://github.com/Azagwen/DataPack_Item_Operations/wiki#item_used-and-tag_used) (obligatory, both can't be used at the same time)
+- [`targets`](https://github.com/Azagwen/DataPack_Item_Operations/wiki#targets) (obligatory)
 
 ## `data_type`
 
